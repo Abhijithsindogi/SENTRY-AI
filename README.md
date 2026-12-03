@@ -163,16 +163,6 @@ The demonstration runs from the existing workspace on loopback. Start it with `S
 | 7 | Research and validation | Capture 01 availability, 57.55 percent recorded, 87.43 percent offline and 29.17 percent causal. Show capture 02, BIDMC rate comparison, and the genuine Sekyo holdout. |
 | 8 | Impact and next validation | Potential to reduce coordination effort. Independent pulse validation, physical feedback verification, live provider test, and additional device and language support. |
 
-### Expected judge questions
-
-- **What is novel?** A signal inventory determines which assessment is defensible for a device. A review combines that evidence with a personal reference or historical context and adds consent-aware family follow-up.
-- **Why show the negative causal result?** Offline zero-phase processing can use samples from both directions. The tested causal candidate performed worse on the local captures, so it was not flashed. The validation limits are part of the engineering result.
-- **Is 87.43 percent accuracy?** It is reconstructed BPM availability during eligible captured time. Neither local PPG capture has independent beat-level labels. BIDMC compares available rates against ECG-derived monitor numerics on different equipment.
-- **Does it work without a watch or internet?** The capability view shows waiting or historical evidence honestly. The synthetic assessment and Family Connect mock run entirely against the local server. Genuine imported data and research PDFs are local in the working workspace.
-- **What happens if family never responds?** A consented live configuration can delay voice and then attempt a backup SMS while unacknowledged. Acknowledgement suppresses pending attempts. The demo logs these stages without a provider. Handset delivery remains unverified.
-- **What changes before a pilot?** Perform independent resting pulse and real-world contact/motion checks, validate alert behavior and accessibility, strengthen privacy and multi-user controls, and verify provider delivery with consenting participants.
-
-The privacy-clean release archive is `SENTRY-AI-hackathon-release-source.zip`. Use the existing workspace for a judge presentation that includes genuine historical data and local research plots. In authenticated mode, use the caregiver role to execute the simulated case and response actions.
 
 ## Twilio trial-only verification
 

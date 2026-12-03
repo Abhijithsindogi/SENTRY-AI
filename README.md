@@ -39,9 +39,6 @@ The default SQLite file is `sentry_alerts.sqlite3`. Set `SENTRY_DB_PATH` for ano
 
 Optional Telegram delivery requires patient opt-in under **Settings** and both `SENTRY_TELEGRAM_BOT_TOKEN` and `SENTRY_TELEGRAM_CHAT_ID` in the server environment. Set up a bot with BotFather and start a private chat with it from the intended caregiver account. Obtain that chat's numeric ID with the official Bot API. Keep the token private. SENTRY queues a generic check-in message for newly created eligible live events. It omits readings, names, notes, device IDs and simulation results. Delivery is attempted once. For Telegram setup see the [official Bot API](https://core.telegram.org/bots/api#sendmessage).
 
-## History and reports
-
-**Reports** supports historical date filters, daily/weekly/monthly groups, source-specific charts, and PDF/CSV downloads. Uploaded records stay historical. The CSV schema is `record_date,metric,value,source`, with ISO dates and metric names listed at `/history/metrics`. Da Halo ZIP uploads are supported. Duplicate uploads use the same record identities, and the analytics view deduplicates overlaps with the original archive. Vendor slot indexes are preserved as identities. Slot times and unverified units are never inferred. The legacy Sekyo history and replay views continue to use the original imported JSON. For a deliberate refresh of that file, use the existing `sekyo_import.py` CLI.
 
 ## Demonstration sequence
 
